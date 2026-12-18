@@ -2,7 +2,7 @@
 
 A multi-stage data analysis project based on the UCI *Bank Marketing* dataset, which contains data from a Portuguese bank's telemarketing campaign for term deposits. The project covers the full workflow: data inspection and cleaning, analysis with Pandas and NumPy, visualization, relational database design with SQL, machine learning with scikit-learn, and techniques for working with larger datasets.
 
-**Author:** Bohdan Bosniuk (student no. 23899)
+**Author:** Bohdan Bosniuk 
 **Institution:** WSPiA in Lublin, 2026
 
 ## Dataset
