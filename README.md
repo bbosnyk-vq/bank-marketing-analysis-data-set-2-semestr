@@ -2,7 +2,7 @@
 
 A multi-stage data analysis project based on the UCI *Bank Marketing* dataset, which contains data from a Portuguese bank's telemarketing campaign for term deposits. The project covers the full workflow: data inspection and cleaning, analysis with Pandas and NumPy, visualization, relational database design with SQL, machine learning with scikit-learn, and techniques for working with larger datasets.
 
-**Author:** Bohdan Bosniuk 
+**Author:** Bohdan Bosniuk (student no. 23899)
 **Institution:** WSPiA in Lublin, 2026
 
 ## Dataset
@@ -19,15 +19,15 @@ A multi-stage data analysis project based on the UCI *Bank Marketing* dataset, w
 
 ## Project stages
 
-| # | Stage | Main tools | Outcome |
-|---|---|---|---|
-| 1 | [Dataset](stages/01-dataset/README.md) | pandas | Dataset description, variables, research questions |
-| 2 | [Data preparation](stages/02-data-preparation/README.md) | pandas | Quality checks, cleaned file |
-| 3 | [Pandas and NumPy analysis](stages/03-pandas-numpy/README.md) | pandas, NumPy | Filtering, grouping, statistics, correlations |
-| 4 | [Visualization](stages/04-visualization/README.md) | Matplotlib, Seaborn | Seven charts with interpretation |
-| 5 | [SQL](stages/05-sql/README.md) | SQLite, SQL | Relational schema, ERD, 13 queries |
-| 6 | [Scikit-learn](stages/06-scikit-learn/README.md) | scikit-learn | Regression, classification, GridSearchCV |
-| 7 | [Big Data](stages/07-big-data/README.md) | pandas, Dask, PySpark, Parquet | Memory optimization, chunking, format comparison |
+| # | Stage | Main tools | Code | Outcome |
+|---|---|---|---|---|
+| 1 | [Dataset](stages/01-dataset/README.md) | pandas | – | Dataset description, variables, research questions |
+| 2 | [Data preparation](stages/02-data-preparation/README.md) | pandas | [`czyszczenie_danych.py`](czyszczenie_danych.py) | Quality checks, cleaned file |
+| 3 | [Pandas and NumPy analysis](stages/03-pandas-numpy/README.md) | pandas, NumPy | [`etap3_analiza_danych.ipynb`](etap3_analiza_danych.ipynb) | Filtering, grouping, statistics, correlations |
+| 4 | [Visualization](stages/04-visualization/README.md) | Matplotlib, Seaborn | [`etap4_wizualizacja.ipynb`](etap4_wizualizacja.ipynb) | Seven charts with interpretation |
+| 5 | [SQL](stages/05-sql/README.md) | SQLite, SQL | [`etap5_sql.ipynb`](etap5_sql.ipynb) | Relational schema, ERD, 13 queries |
+| 6 | [Scikit-learn](stages/06-scikit-learn/README.md) | scikit-learn | [`etap6_Zaawansowana_analiza.ipynb`](etap6_Zaawansowana_analiza.ipynb) | Regression, classification, GridSearchCV |
+| 7 | [Big Data](stages/07-big-data/README.md) | pandas, Dask, PySpark, Parquet | [`etap7_Big_data.ipynb`](etap7_Big_data.ipynb) | Memory optimization, chunking, format comparison |
 
 ## Key findings
 
@@ -42,18 +42,24 @@ A multi-stage data analysis project based on the UCI *Bank Marketing* dataset, w
 
 ```
 bank-marketing-analysis/
-├── data/              # place bank-full.csv here (download from UCI)
-├── stages/            # one README per stage
-│   ├── 01-dataset/
-│   ├── 02-data-preparation/
-│   ├── 03-pandas-numpy/
-│   ├── 04-visualization/
-│   ├── 05-sql/
-│   ├── 06-scikit-learn/
-│   └── 07-big-data/
-├── notebooks/         # Jupyter / Colab notebooks for each stage
-└── README.md
+├── README.md
+├── czyszczenie_danych.py             # Stage 2: cleaning script
+├── etap3_analiza_danych.ipynb        # Stage 3
+├── etap4_wizualizacja.ipynb          # Stage 4
+├── etap5_sql.ipynb                   # Stage 5
+├── etap6_Zaawansowana_analiza.ipynb  # Stage 6
+├── etap7_Big_data.ipynb              # Stage 7
+└── stages/                           # one README per stage
+    ├── 01-dataset/
+    ├── 02-data-preparation/
+    ├── 03-pandas-numpy/
+    ├── 04-visualization/
+    ├── 05-sql/
+    ├── 06-scikit-learn/
+    └── 07-big-data/
 ```
+
+The data file `bank-full.csv` is not included. Download it from the UCI link above and place it in the same folder as the code. Stages 2–7 create their own output files (`bank-full_clean.csv`, `bank.db`, `bank_big.csv`), which are not stored in the repository.
 
 ## How to run
 
@@ -62,6 +68,8 @@ Requirements: Python 3.10+ and the following packages:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn dask pyspark pyarrow
 ```
+
+Suggested run order (based on the report): run `czyszczenie_danych.py` first to create `bank-full_clean.csv`, then the notebooks in order from stage 3 to stage 7. Stage 7 creates a file of about 79 MB, so it should not be committed to the repository.
 
 PySpark requires Java to be installed. Load the data with the correct separator:
 
