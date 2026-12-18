@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`etap6_Zaawansowana_analiza.ipynb`](../../etap6_Zaawansowana_analiza.ipynb)
+
 ## Goal
 
 Prepare real data for modeling, build regression and classification models, evaluate them, optimize one model with cross-validation and `GridSearchCV`, and use the final model to predict new cases.

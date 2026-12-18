@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** no separate file. This stage is documented here.
+
 ## Goal
 
 Understand the data, define the analysis goal, and formulate research questions.

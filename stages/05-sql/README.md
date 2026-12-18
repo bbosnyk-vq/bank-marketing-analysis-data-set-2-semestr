@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`etap5_sql.ipynb`](../../etap5_sql.ipynb)
+
 ## Goal
 
 Design a relational database, create tables with primary and foreign keys, load the data, and answer questions with SQL queries.

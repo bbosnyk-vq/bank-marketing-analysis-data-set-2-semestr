@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`czyszczenie_danych.py`](../../czyszczenie_danych.py)
+
 ## Goal
 
 Check the quality of the dataset and clean it so it can be used for analysis and modeling.

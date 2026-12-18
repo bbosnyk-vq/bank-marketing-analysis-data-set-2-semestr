@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`etap4_wizualizacja.ipynb`](../../etap4_wizualizacja.ipynb)
+
 ## Goal
 
 Create six required charts (plus one enlarged scatter plot) with Pandas, Matplotlib, and Seaborn, and interpret each one.

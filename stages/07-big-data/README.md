@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`etap7_Big_data.ipynb`](../../etap7_Big_data.ipynb)
+
 ## Goal
 
 Learn practical ways to work with larger datasets: reducing memory use, speeding up computations, processing data in chunks, using Dask and PySpark, and choosing an efficient file format.

@@ -2,6 +2,8 @@
 
 [← Back to project overview](../../README.md)
 
+**Code:** [`etap3_analiza_danych.ipynb`](../../etap3_analiza_danych.ipynb)
+
 ## Goal
 
 Practice the core Pandas and NumPy operations on the cleaned dataset: loading, filtering, sorting, aggregation, grouping, descriptive statistics, correlation, and array operations.
