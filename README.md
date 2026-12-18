@@ -1,2 +1,10 @@
-# bank-marketing-analysis-data-set-2-semestr
-Multi-stage data analysis of the UCI Bank Marketing dataset: pandas/NumPy analysis, visualization, SQL database, scikit-learn models, and big-data processing with Dask and PySpark.
+bank-marketing-analysis/
+├── README.md                      
+└── stages/
+    ├── 01-dataset/README.md
+    ├── 02-data-preparation/README.md
+    ├── 03-pandas-numpy/README.md
+    ├── 04-visualization/README.md
+    ├── 05-sql/README.md
+    ├── 06-scikit-learn/README.md
+    └── 07-big-data/README.md
